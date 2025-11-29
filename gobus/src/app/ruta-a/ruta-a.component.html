@@ -1,0 +1,15 @@
+<h2>Ruta A - Recorrido del Bus</h2>
+
+<div class="map-wrapper">
+  <google-map 
+    height="100%" 
+    width="100%" 
+    [center]="center" 
+    [zoom]="zoom">
+    
+    @if (directionsResults$ | async; as directionsResults) {
+      <map-directions-renderer [directions]="directionsResults"></map-directions-renderer>
+    }
+    
+  </google-map>
+</div>

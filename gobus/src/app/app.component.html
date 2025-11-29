@@ -1,0 +1,26 @@
+@if (!isRoute()) {
+  <div class="welcome-root">
+    <header class="welcome-header">
+      <h1>Bienvenido a Gooo Bus</h1>
+      <img class="header-logo" src="assets/img/gobuss.jpeg" alt="Logo GoBus" />
+      <p class="subtitle">Seguimiento en tiempo real del autobús — visualiza su ubicación y estado.</p>
+    </header>
+
+    <main class="welcome-main">
+      <div class="card">
+        <h2>¡Listo para empezar!</h2>
+        <p>Pulsa el botón para ver las rutas.</p>
+        <div class="actions">
+          <button class="btn primary" (click)="irARutaA()">Ver ruta A</button>
+          <button class="btn primary" (click)="irARutaB()">Ver ruta B</button>
+        </div>
+      </div>
+    </main>
+
+    <footer class="welcome-footer">
+      <small>© UNIVERSIDAD JOSE MARIA ARGUEDAS</small>
+    </footer>
+  </div>
+}
+
+<router-outlet></router-outlet>

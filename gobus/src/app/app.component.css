@@ -1,0 +1,109 @@
+/* Fondo y layout */
+.welcome-root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg,#0b5fff 0%, #6b8cff 60%, #f5f7fb 100%);
+  color: #0b1b3a;
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+/* Header */
+.welcome-header {
+  padding: 3rem 1.25rem 1.5rem;
+  text-align: center;
+  color: white;
+}
+.welcome-header h1 {
+  margin: 0;
+  font-size: 2.25rem;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+}
+.subtitle {
+  margin-top: 0.5rem;
+  opacity: 0.95;
+}
+
+/* Main card centrada */
+.welcome-main {
+  flex: 1 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+.card {
+  background: white;
+  border-radius: 12px;
+  max-width: 720px;
+  width: 100%;
+  padding: 1.6rem;
+  box-shadow: 0 8px 30px rgba(3, 13, 50, 0.12);
+  text-align: center;
+}
+.card h2 {
+  margin: 0 0 0.5rem;
+  color: #0b1b3a;
+}
+.card p {
+  margin: 0 0 1rem;
+  color: #334155;
+}
+
+/* Botones */
+.actions {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+  margin-top: 0.5rem;
+}
+.btn {
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  font-weight: 600;
+  background: transparent;
+  color: #0b5fff;
+}
+.btn.primary {
+  background: linear-gradient(90deg,#0b5fff,#5b8bff);
+  color: white;
+  box-shadow: 0 6px 16px rgba(11,91,255,0.22);
+  border: none;
+}
+
+/* Footer */
+.welcome-footer {
+  padding: 0.75rem;
+  text-align: center;
+  font-size: 0.85rem;
+  color: rgba(11,27,58,0.65);
+  background: rgba(255,255,255,0.02);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .welcome-header h1 { font-size: 1.6rem; }
+  .card { padding: 1.1rem; }
+  .actions { flex-direction: column; }
+  .btn { width: 100%; }
+}
+
+/* Logo del header (consolidado) */
+.welcome-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+.header-logo {
+  width: 160px; /* tamaño aumentado en escritorio */
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+@media (max-width:600px){
+  .header-logo { width: 120px; /* tamaño aumentado en móvil */ }
+}

@@ -1,0 +1,13 @@
+.map-wrapper {
+  height: 500px; /* Puedes cambiar esto a 80vh si quieres que ocupe casi toda la pantalla */
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  overflow: hidden; /* Para que las esquinas redondeadas funcionen */
+}
+
+h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 1rem;
+}
